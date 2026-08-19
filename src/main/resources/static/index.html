@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulseboard — Your Team's Work, One Heartbeat Away</title>
+    <meta name="description" content="Pulseboard is a real-time team activity dashboard for async-first engineering teams. See commits, PRs, deploys, and blockers in one live pulse.">
+    <meta name="keywords" content="team dashboard, engineering, real-time, async, productivity">
+    <meta name="author" content="Pulseboard">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Pulseboard — Your Team's Work, One Heartbeat Away">
+    <meta property="og:description" content="A real-time team activity dashboard for async-first engineering teams.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- NAVIGATION                                  -->
+    <!-- ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                    <path d="M8 16 Q12 8, 16 16 Q20 24, 24 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                    <circle cx="16" cy="16" r="3" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">Pulseboard</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                    <a href="#pricing" class="btn btn-nav" id="cta-nav">Get Early Access</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- HERO                                        -->
+    <!-- ═══════════════════════════════════════════ -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-badge" data-reveal>
+                <span class="badge-dot"></span>
+                Now in early access
+            </div>
+            <h1 class="hero-title" data-reveal>
+                Stop asking.<br>
+                <span class="hero-title-accent">Start seeing.</span>
+            </h1>
+            <p class="hero-subtitle" data-reveal>
+                Pulseboard shows your entire team's work in one live dashboard&mdash;commits, PRs, deploys, blockers&mdash;so nobody wastes another standup asking "what are you working on?"
+            </p>
+            <div class="hero-actions" data-reveal>
+                <a href="#showcase" class="btn btn-primary" id="cta-hero-primary">
+                    See it in action
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="btn-icon">
+                        <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                </a>
+                <a href="#pricing" class="btn btn-secondary" id="cta-hero-secondary">Get Early Access</a>
+            </div>
+            <div class="hero-proof" data-reveal>
+                <div class="hero-stat">
+                    <span class="hero-stat-value">3</span>
+                    <span class="hero-stat-label">integrations at launch</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value">&lt;2 min</span>
+                    <span class="hero-stat-label">setup time</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value">Free</span>
+                    <span class="hero-stat-label">for small teams</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- PRODUCT SHOWCASE                            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag">Product</span>
+                <h2 class="section-title">This is what your Monday morning looks like</h2>
+                <p class="section-subtitle">A real dashboard, not a marketing render. This is the actual interface your team would see.</p>
+            </div>
+
+            <div class="dashboard-wrapper" data-reveal>
+                <div class="dashboard-window">
+                    <div class="dashboard-titlebar">
+                        <div class="titlebar-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="titlebar-text">Pulseboard — Team Overview</span>
+                        <div class="titlebar-spacer"></div>
+                    </div>
+
+                    <div class="dashboard-body">
+                        <!-- Top row: Stats -->
+                        <div class="dash-stats-row">
+                            <div class="dash-stat-card">
+                                <div class="dash-stat-icon" style="--accent: #6366f1;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                                </div>
+                                <div class="dash-stat-info">
+                                    <span class="dash-stat-value" id="stat-commits">47</span>
+                                    <span class="dash-stat-label">Commits today</span>
+                                </div>
+                                <span class="dash-stat-trend up">+12%</span>
+                            </div>
+                            <div class="dash-stat-card">
+                                <div class="dash-stat-icon" style="--accent: #06b6d4;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M11 18H8a2 2 0 0 1-2-2V9"/></svg>
+                                </div>
+                                <div class="dash-stat-info">
+                                    <span class="dash-stat-value" id="stat-prs">8</span>
+                                    <span class="dash-stat-label">Open PRs</span>
+                                </div>
+                                <span class="dash-stat-trend up">+3</span>
+                            </div>
+                            <div class="dash-stat-card">
+                                <div class="dash-stat-icon" style="--accent: #10b981;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                </div>
+                                <div class="dash-stat-info">
+                                    <span class="dash-stat-value" id="stat-deploys">3</span>
+                                    <span class="dash-stat-label">Deploys today</span>
+                                </div>
+                                <span class="dash-stat-trend neutral">stable</span>
+                            </div>
+                            <div class="dash-stat-card">
+                                <div class="dash-stat-icon" style="--accent: #f59e0b;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                                </div>
+                                <div class="dash-stat-info">
+                                    <span class="dash-stat-value" id="stat-blockers">1</span>
+                                    <span class="dash-stat-label">Blocker</span>
+                                </div>
+                                <span class="dash-stat-trend down">needs attention</span>
+                            </div>
+                        </div>
+
+                        <!-- Middle: Pulse chart + Activity feed -->
+                        <div class="dash-main-row">
+                            <div class="dash-pulse-chart">
+                                <div class="dash-card-header">
+                                    <h3>Team Pulse</h3>
+                                    <span class="dash-live-badge"><span class="dash-live-dot"></span>Live</span>
+                                </div>
+                                <div class="pulse-chart-area" id="pulse-chart">
+                                    <!-- Bars rendered by JS -->
+                                </div>
+                                <div class="pulse-chart-labels">
+                                    <span>9am</span><span>10am</span><span>11am</span><span>12pm</span><span>1pm</span><span>2pm</span><span>3pm</span><span>4pm</span><span>5pm</span>
+                                </div>
+                            </div>
+
+                            <div class="dash-activity-feed">
+                                <div class="dash-card-header">
+                                    <h3>Recent Activity</h3>
+                                    <span class="dash-badge">Today</span>
+                                </div>
+                                <ul class="activity-list" id="activity-list">
+                                    <li class="activity-item">
+                                        <div class="activity-avatar" style="--hue: 260;">A</div>
+                                        <div class="activity-content">
+                                            <span class="activity-text"><strong>Arjun M.</strong> merged PR #142 <em>fix: auth token refresh</em></span>
+                                            <span class="activity-time">2 min ago</span>
+                                        </div>
+                                    </li>
+                                    <li class="activity-item">
+                                        <div class="activity-avatar" style="--hue: 180;">S</div>
+                                        <div class="activity-content">
+                                            <span class="activity-text"><strong>Sara K.</strong> deployed <em>v2.4.1</em> to staging</span>
+                                            <span class="activity-time">8 min ago</span>
+                                        </div>
+                                    </li>
+                                    <li class="activity-item">
+                                        <div class="activity-avatar" style="--hue: 340;">R</div>
+                                        <div class="activity-content">
+                                            <span class="activity-text"><strong>Ravi P.</strong> pushed 3 commits to <em>feature/dashboard</em></span>
+                                            <span class="activity-time">14 min ago</span>
+                                        </div>
+                                    </li>
+                                    <li class="activity-item">
+                                        <div class="activity-avatar" style="--hue: 40;">M</div>
+                                        <div class="activity-content">
+                                            <span class="activity-text"><strong>Mei L.</strong> flagged blocker: <em>CI pipeline timeout on main</em></span>
+                                            <span class="activity-time">22 min ago</span>
+                                        </div>
+                                    </li>
+                                    <li class="activity-item">
+                                        <div class="activity-avatar" style="--hue: 120;">D</div>
+                                        <div class="activity-content">
+                                            <span class="activity-text"><strong>Dev T.</strong> opened PR #143 <em>feat: team pulse chart</em></span>
+                                            <span class="activity-time">31 min ago</span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Bottom: Team status row -->
+                        <div class="dash-team-row">
+                            <div class="dash-card-header">
+                                <h3>Team Status</h3>
+                                <span class="dash-badge">5 members</span>
+                            </div>
+                            <div class="team-members">
+                                <div class="team-member">
+                                    <div class="member-avatar" style="--hue: 260;">A</div>
+                                    <span class="member-name">Arjun</span>
+                                    <span class="member-status status-active"><span class="status-dot"></span>Coding</span>
+                                </div>
+                                <div class="team-member">
+                                    <div class="member-avatar" style="--hue: 180;">S</div>
+                                    <span class="member-name">Sara</span>
+                                    <span class="member-status status-review"><span class="status-dot"></span>In Review</span>
+                                </div>
+                                <div class="team-member">
+                                    <div class="member-avatar" style="--hue: 340;">R</div>
+                                    <span class="member-name">Ravi</span>
+                                    <span class="member-status status-focus"><span class="status-dot"></span>Deep Work</span>
+                                </div>
+                                <div class="team-member">
+                                    <div class="member-avatar" style="--hue: 40;">M</div>
+                                    <span class="member-name">Mei</span>
+                                    <span class="member-status status-blocked"><span class="status-dot"></span>Blocked</span>
+                                </div>
+                                <div class="team-member">
+                                    <div class="member-avatar" style="--hue: 120;">D</div>
+                                    <span class="member-name">Dev</span>
+                                    <span class="member-status status-active"><span class="status-dot"></span>Coding</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Glow effect under the dashboard -->
+                <div class="dashboard-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- FEATURES                                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag">Features</span>
+                <h2 class="section-title">Everything your standups wish they were</h2>
+                <p class="section-subtitle">Three capabilities. Zero meetings replaced by other meetings.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-reveal>
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Real-time Pulse</h3>
+                    <p class="feature-desc">
+                        Live activity stream from GitHub, GitLab, and Jira. Every commit, every PR, every deploy — the moment it happens, not in tomorrow's standup.
+                    </p>
+                </div>
+
+                <div class="feature-card" data-reveal>
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Zero Standups</h3>
+                    <p class="feature-desc">
+                        Async status updates that write themselves from your tools. Your team's context is always fresh — no one has to stop coding to type it.
+                    </p>
+                </div>
+
+                <div class="feature-card" data-reveal>
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <polyline points="9 12 11 14 15 10"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Focus Guard</h3>
+                    <p class="feature-desc">
+                        See who's in deep work before you ping them. Respect flow state, reduce interruptions, ship faster. The best meeting is the one that never happens.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- HOW IT WORKS                                -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">Three steps. No migration headache.</h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card" data-reveal>
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Connect your tools</h3>
+                    <p class="step-desc">OAuth into GitHub, GitLab, or Jira. Takes 30 seconds. We read activity, we never write or modify anything.</p>
+                </div>
+                <div class="step-connector" data-reveal></div>
+                <div class="step-card" data-reveal>
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Your team's pulse appears</h3>
+                    <p class="step-desc">Within minutes, see commits, PRs, deploys, and blockers in a single dashboard. No configuration, no custom fields.</p>
+                </div>
+                <div class="step-connector" data-reveal></div>
+                <div class="step-card" data-reveal>
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Ship, don't sync</h3>
+                    <p class="step-desc">Replace your daily standup with a 10-second glance. Know what shipped, what's stuck, and who needs help — right now.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- PRICING                                     -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Honest pricing. No surprises.</h2>
+                <p class="section-subtitle">We're in early access. Pricing may change, but early users lock in their rate.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card" data-reveal>
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Free</h3>
+                        <div class="pricing-price">
+                            <span class="pricing-amount">$0</span>
+                            <span class="pricing-period">forever</span>
+                        </div>
+                        <p class="pricing-desc">For small teams getting started.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Up to 5 team members
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            1 connected integration
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            7-day activity history
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Real-time pulse dashboard
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" id="cta-pricing-free">Start Free</a>
+                </div>
+
+                <div class="pricing-card pricing-card-featured" data-reveal>
+                    <div class="pricing-badge">Early Access Rate</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Team</h3>
+                        <div class="pricing-price">
+                            <span class="pricing-amount">$8</span>
+                            <span class="pricing-period">/ seat / month</span>
+                        </div>
+                        <p class="pricing-desc">For teams that ship fast and stay aligned.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Unlimited team members
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            All integrations (GitHub, GitLab, Jira)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            90-day activity history
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Focus Guard & deep work signals
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Priority support
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" id="cta-pricing-team">Get Early Access</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- FOOTER                                      -->
+    <!-- ═══════════════════════════════════════════ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 16 Q12 8, 16 16 Q20 24, 24 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                            <circle cx="16" cy="16" r="3" fill="currentColor"/>
+                        </svg>
+                        <span class="logo-text">Pulseboard</span>
+                    </a>
+                    <p class="footer-tagline">Your team's work, one heartbeat away.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#how-it-works">How It Works</a>
+                        <a href="#pricing">Pricing</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="#">Twitter</a>
+                        <a href="#">GitHub</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pulseboard. Built for the Acdyon Technologies challenge.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Konami Easter Egg canvas -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
